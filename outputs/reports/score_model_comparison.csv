@@ -1,0 +1,4 @@
+model,r2,mae,rmse,cv_r2
+Ridge Regression,0.831,6.12,9.84,0.790±0.093
+Random Forest,0.9335,4.04,6.17,0.832±0.120
+XGBoost,0.9649,2.72,4.48,0.897±0.070

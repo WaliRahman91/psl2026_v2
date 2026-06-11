@@ -1,0 +1,11 @@
+flask
+flask-cors
+scikit-learn
+xgboost
+numpy
+pandas
+imbalanced-learn
+matplotlib
+seaborn
+jupyter
+nbformat

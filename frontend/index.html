@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>PSL 2026 Analytics</title>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<header class="header">
+  <div class="header-inner">
+    <div class="logo">
+      <span>🏏</span>
+      <div><h1>PSL 2026 Analytics</h1><p>Win Probability · Score Predictor · Player Form</p></div>
+    </div>
+    <div class="api-badge" id="apiBadge">Connecting…</div>
+  </div>
+</header>
+
+<nav class="tabs">
+  <button class="tab active" onclick="switchTab('win',this)">🎯 Win Probability</button>
+  <button class="tab" onclick="switchTab('score',this)">📊 Score Predictor</button>
+  <button class="tab" onclick="switchTab('form',this)">⚡ Player Form</button>
+</nav>
+
+<main class="main">
+
+<!-- ══════════════════════════════════════════════════════
+     TAB 1 — WIN PROBABILITY
+═══════════════════════════════════════════════════════ -->
+<section id="tab-win" class="tab-content active">
+  <div class="section-header">
+    <h2>🎯 Match Win Probability</h2>
+    <p>Select teams and toss details — stats are auto-loaded from PSL 2026 data</p>
+  </div>
+
+  <div class="matchup-grid">
+    <!-- Batting team -->
+    <div class="team-selector bat-side">
+      <div class="selector-label">🏏 Batting First</div>
+      <select id="winBatTeam" onchange="loadTeamCard('bat')">
+        <option value="">— Select Team —</option>
+      </select>
+      <div class="team-card-info" id="batCard" style="display:none"></div>
+    </div>
+
+    <div class="vs-center">
+      <div class="vs-ring">VS</div>
+      <div class="toss-box">
+        <label>🎲 Toss Won By</label>
+        <select id="winTossWinner">
+          <option value="bat">Batting Team</option>
+          <option value="bowl">Bowling Team</option>
+        </select>
+        <label style="margin-top:10px">🏟️ Venue</label>
+        <select id="winVenue"></select>
+      </div>
+    </div>
+
+    <!-- Bowling team -->
+    <div class="team-selector bowl-side">
+      <div class="selector-label">🎳 Bowling / Chasing</div>
+      <select id="winBowlTeam" onchange="loadTeamCard('bowl')">
+        <option value="">— Select Team —</option>
+      </select>
+      <div class="team-card-info" id="bowlCard" style="display:none"></div>
+    </div>
+  </div>
+
+  <div class="btn-row">
+    <button class="predict-btn" onclick="predictWin()">🔮 Predict Winner</button>
+  </div>
+
+  <div id="winResult" class="result-box" style="display:none">
+    <div class="winner-crown" id="winnerCrown"></div>
+    <div class="prob-container">
+      <div class="prob-side">
+        <span class="prob-team" id="probBatLabel">—</span>
+        <div class="prob-track"><div class="prob-fill green-fill" id="probBatBar"></div></div>
+        <span class="prob-pct" id="probBatPct">—</span>
+      </div>
+      <div class="prob-divider"></div>
+      <div class="prob-side right">
+        <span class="prob-pct" id="probBowlPct">—</span>
+        <div class="prob-track"><div class="prob-fill red-fill" id="probBowlBar"></div></div>
+        <span class="prob-team" id="probBowlLabel">—</span>
+      </div>
+    </div>
+    <div class="model-tag" id="winModelTag"></div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════
+     TAB 2 — SCORE PREDICTOR
+═══════════════════════════════════════════════════════ -->
+<section id="tab-score" class="tab-content">
+  <div class="section-header">
+    <h2>📊 Score Predictor</h2>
+    <p>Enter current match situation to project the final score</p>
+  </div>
+
+  <div class="score-form">
+    <div class="form-row">
+      <div class="form-group">
+        <label>🏏 Batting Team</label>
+        <select id="scoreBatTeam"></select>
+      </div>
+      <div class="form-group">
+        <label>🎳 Bowling Team</label>
+        <select id="scoreBowlTeam"></select>
+      </div>
+      <div class="form-group">
+        <label>🏟️ Venue</label>
+        <select id="scoreVenue"></select>
+      </div>
+    </div>
+
+    <div class="form-row">
+      <div class="form-group">
+        <label>Inning</label>
+        <select id="scoreInning" onchange="toggleTarget()">
+          <option value="1">1st Innings</option>
+          <option value="2">2nd Innings (Chasing)</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Current Score</label>
+        <input type="number" id="currentScore" value="0" min="0" max="300"/>
+      </div>
+      <div class="form-group">
+        <label>Wickets Fallen</label>
+        <input type="number" id="wicketsFallen" value="0" min="0" max="10"/>
+      </div>
+      <div class="form-group">
+        <label>Overs Completed</label>
+        <input type="number" id="oversCompleted" value="0" min="0" max="20" step="0.1"/>
+      </div>
+    </div>
+
+    <div class="form-row" id="targetRow" style="display:none">
+      <div class="form-group">
+        <label>🎯 Target (1st innings score)</label>
+        <input type="number" id="targetScore" value="0" min="0" max="400"/>
+      </div>
+    </div>
+
+    <div class="btn-row">
+      <button class="predict-btn" onclick="predictScore()">📈 Project Score</button>
+    </div>
+  </div>
+
+  <div id="scoreResult" class="result-box" style="display:none">
+    <div class="score-cards">
+      <div class="score-card">
+        <div class="sc-label">Projected Final</div>
+        <div class="sc-value green" id="projScore">—</div>
+        <div class="sc-sub" id="projScoreSub"></div>
+      </div>
+      <div class="score-card">
+        <div class="sc-label">Current RR</div>
+        <div class="sc-value" id="currentRR">—</div>
+      </div>
+      <div class="score-card">
+        <div class="sc-label">Projected RR</div>
+        <div class="sc-value" id="projRR">—</div>
+      </div>
+      <div class="score-card" id="rrrCard" style="display:none">
+        <div class="sc-label">Req. Run Rate</div>
+        <div class="sc-value" id="rrr">—</div>
+      </div>
+    </div>
+    <div class="chase-outlook" id="chaseOutlook" style="display:none"></div>
+    <div class="model-tag" id="scoreModelTag"></div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════
+     TAB 3 — PLAYER FORM
+═══════════════════════════════════════════════════════ -->
+<section id="tab-form" class="tab-content">
+  <div class="section-header">
+    <h2>⚡ Player Form Analyser</h2>
+    <p>PSL 2026 season form ratings based on runs, wickets, strike rate & economy</p>
+  </div>
+
+  <div class="form-controls">
+    <select id="formTeamFilter" onchange="filterPlayers()">
+      <option value="">All Teams</option>
+    </select>
+    <select id="formRoleFilter" onchange="filterPlayers()">
+      <option value="">All Roles</option>
+      <option value="Batsman">Batsman</option>
+      <option value="Bowler">Bowler</option>
+      <option value="All-rounder">All-rounder</option>
+      <option value="Wicketkeeper-Batsman">Wicketkeeper</option>
+    </select>
+    <select id="formRatingFilter" onchange="filterPlayers()">
+      <option value="">All Form</option>
+      <option value="HOT">🔥 HOT</option>
+      <option value="GOOD">✅ GOOD</option>
+      <option value="AVERAGE">⚠️ AVERAGE</option>
+      <option value="POOR">❄️ POOR</option>
+    </select>
+  </div>
+
+  <div id="playerGrid" class="player-grid"></div>
+</section>
+
+</main>
+
+<!-- Player detail modal -->
+<div id="playerModal" class="modal" onclick="closeModal(event)">
+  <div class="modal-card">
+    <button class="modal-close" onclick="document.getElementById('playerModal').style.display='none'">✕</button>
+    <div id="modalContent"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+<script src="script.js"></script>
+</body>
+</html>

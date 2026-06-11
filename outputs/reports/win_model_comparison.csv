@@ -1,0 +1,4 @@
+model,accuracy,f1,roc_auc,cv_f1
+Logistic Regression,0.8182,0.8333,0.9286,0.798±0.073
+Random Forest,0.8182,0.8333,0.9643,0.783±0.078
+XGBoost,0.8182,0.8333,0.75,0.754±0.088

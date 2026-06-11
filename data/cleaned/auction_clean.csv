@@ -1,0 +1,137 @@
+player_name,nationality,role,acquisition_type,category,base_price_pkr_lakh,sold_price_pkr_lakh,team,overseas,retained_or_new,is_overseas,price_mult
+Saim Ayub,Pakistan,Batsman,Retention,Platinum,420.0,1260.0,Hyderabad Kingsmen,No,Retained,0,3.0
+Shadab Khan,Pakistan,All-rounder,Retention,Platinum,420.0,700.0,Islamabad United,No,Retained,0,1.6666666666666667
+Shaheen Shah Afridi,Pakistan,Bowler,Retention,Platinum,420.0,700.0,Lahore Qalandars,No,Retained,0,1.6666666666666667
+Babar Azam,Pakistan,Batsman,Retention,Platinum,420.0,700.0,Peshawar Zalmi,No,Retained,0,1.6666666666666667
+Abrar Ahmed,Pakistan,Bowler,Retention,Platinum,420.0,700.0,Quetta Gladiators,No,Retained,0,1.6666666666666667
+Mohammad Nawaz,Pakistan,All-rounder,Retention,Platinum,420.0,616.0,Sialkot Stallionz,No,Retained,0,1.4666666666666666
+Usman Tariq,Pakistan,Batsman,Retention,Diamond,220.0,560.0,Quetta Gladiators,No,Retained,0,2.5454545454545454
+Mohammad Rizwan,Pakistan,Wicketkeeper-Batsman,Retention,Platinum,420.0,560.0,Pindiz,No,Retained,0,1.3333333333333333
+Hassan Ali,Pakistan,Bowler,Retention,Platinum,420.0,476.0,Karachi Kings,No,Retained,0,1.1333333333333333
+Usman Khan,Pakistan,Batsman,Retention,Diamond,220.0,462.0,Hyderabad Kingsmen,No,Retained,0,2.1
+Sufiyan Muqeem,Pakistan,Bowler,Retention,Diamond,220.0,440.0,Peshawar Zalmi,No,Retained,0,2.0
+Hassan Nawaz,Pakistan,Bowler,Retention,Gold,110.0,392.0,Quetta Gladiators,No,Retained,0,3.5636363636363635
+Salman Mirza,Pakistan,All-rounder,Retention,Diamond,220.0,392.0,Sialkot Stallionz,No,Retained,0,1.7818181818181817
+Khushdil Shah,Pakistan,All-rounder,Retention,Gold,110.0,336.0,Karachi Kings,No,Retained,0,3.0545454545454547
+Abbas Afridi,Pakistan,Bowler,Retention,Diamond,220.0,308.0,Karachi Kings,No,Retained,0,1.4
+Sam Billings,England,Wicketkeeper-Batsman,Retention,Diamond,220.0,308.0,Pindiz,Yes,Retained,1,1.4
+Sikandar Raza,Zimbabwe,All-rounder,Retention,Gold,110.0,280.0,Lahore Qalandars,Yes,Retained,1,2.5454545454545454
+Abdul Samad,Pakistan,All-rounder,Retention,Gold,110.0,280.0,Peshawar Zalmi,No,Retained,0,2.5454545454545454
+Ahmed Daniyal,Pakistan,Bowler,Retention,Gold,110.0,224.0,Sialkot Stallionz,No,Retained,0,2.036363636363636
+Abdullah Shafique,Pakistan,Batsman,Retention,Diamond,220.0,220.0,Lahore Qalandars,No,Retained,0,1.0
+Akif Javed,Pakistan,Bowler,Retention,Gold,110.0,196.0,Hyderabad Kingsmen,No,Retained,0,1.7818181818181817
+Ali Raza,Pakistan,Bowler,Retention,Emerging,60.0,196.0,Peshawar Zalmi,No,Retained,0,3.2666666666666666
+Andries Gous,United States,Wicketkeeper-Batsman,Retention,Silver,110.0,140.0,Islamabad United,Yes,Retained,1,1.2727272727272727
+Salman Irshad,Pakistan,Bowler,Retention,Gold,110.0,120.0,Islamabad United,No,Retained,0,1.0909090909090908
+Zaman Khan,Pakistan,Bowler,Retention,Gold,110.0,112.0,Pindiz,No,Retained,0,1.018181818181818
+Shamyl Hussain,Pakistan,Batsman,Retention,Emerging,60.0,84.0,Quetta Gladiators,No,Retained,0,1.4
+Saad Masood,Pakistan,Bowler,Retention,Emerging,60.0,84.0,Sialkot Stallionz,No,Retained,0,1.4
+Mohammad Naeem,Pakistan,Batsman,Retention,Silver,60.0,70.0,Lahore Qalandars,No,Retained,0,1.1666666666666667
+Saad Baig,Pakistan,Batsman,Retention,Emerging,60.0,60.0,Karachi Kings,No,Retained,0,1.0
+Yasir Khan,Pakistan,Wicketkeeper-Batsman,Retention,Emerging,60.0,60.0,Pindiz,No,Retained,0,1.0
+Steve Smith,Australia,Batsman,Direct Signing,,,1400.0,Sialkot Stallionz,Yes,New,1,1.0
+Moeen Ali,England,All-rounder,Direct Signing,,,644.0,Karachi Kings,Yes,New,1,1.0
+Mustafizur Rahman,Bangladesh,Bowler,Direct Signing,,,644.0,Lahore Qalandars,Yes,New,1,1.0
+Devon Conway,New Zealand,Batsman,Direct Signing,,,630.0,Islamabad United,Yes,New,1,1.0
+Aaron Hardie,Australia,All-rounder,Direct Signing,,,630.0,Peshawar Zalmi,Yes,New,1,1.0
+Marnus Labuschagne,Australia,Batsman,Direct Signing,,,588.0,Hyderabad Kingsmen,Yes,New,1,1.0
+Spencer Johnson,Australia,Bowler,Direct Signing,,,560.0,Quetta Gladiators,Yes,New,1,1.0
+Faheem Ashraf,Pakistan,All-rounder,Auction,Platinum,420.0,850.0,Islamabad United,No,New,0,2.0238095238095237
+Naseem Shah,Pakistan,Bowler,Auction,Platinum,420.0,865.0,Pindiz,No,New,0,2.0595238095238093
+David Warner,Australia,Batsman,Auction,Platinum,420.0,790.0,Karachi Kings,Yes,New,1,1.880952380952381
+Daryl Mitchell,New Zealand,All-rounder,Auction,Platinum,420.0,805.0,Pindiz,Yes,New,1,1.9166666666666667
+Haris Rauf,Pakistan,Bowler,Auction,Platinum,420.0,760.0,Lahore Qalandars,No,New,0,1.8095238095238095
+Fakhar Zaman,Pakistan,Batsman,Auction,Platinum,420.0,795.0,Lahore Qalandars,No,New,0,1.8928571428571428
+Mark Chapman,New Zealand,Batsman,Auction,Platinum,420.0,700.0,Islamabad United,Yes,New,1,1.6666666666666667
+Salman Ali Agha,Pakistan,All-rounder,Auction,Platinum,420.0,585.0,Karachi Kings,No,New,0,1.3928571428571428
+Sahibzada Farhan,Pakistan,Batsman,Auction,Platinum,420.0,570.0,Sialkot Stallionz,No,New,0,1.3571428571428572
+Rilee Rossouw,South Africa,Batsman,Auction,Platinum,420.0,550.0,Quetta Gladiators,Yes,New,1,1.3095238095238095
+Mohammad Amir,Pakistan,Bowler,Auction,Platinum,420.0,540.0,Pindiz,No,New,0,1.2857142857142858
+Khawaja Nafay,Pakistan,Batsman,Auction,Silver,110.0,650.0,Quetta Gladiators,No,New,0,5.909090909090909
+Azam Khan,Pakistan,Wicketkeeper-Batsman,Auction,Silver,110.0,365.0,Karachi Kings,No,New,0,3.3181818181818183
+Usama Mir,Pakistan,Bowler,Auction,Diamond,220.0,350.0,Lahore Qalandars,No,New,0,1.5909090909090908
+Adam Zampa,Australia,Bowler,Auction,Platinum,420.0,450.0,Karachi Kings,Yes,New,1,1.0714285714285714
+Ashton Turner,Australia,All-rounder,Auction,Platinum,420.0,420.0,Sialkot Stallionz,Yes,New,1,1.0
+Tom Curran,England,All-rounder,Auction,Platinum,420.0,420.0,Quetta Gladiators,Yes,New,1,1.0
+Riley Meredith,Australia,Bowler,Auction,Platinum,420.0,420.0,Hyderabad Kingsmen,Yes,New,1,1.0
+Michael Bracewell,New Zealand,All-rounder,Auction,Platinum,420.0,420.0,Peshawar Zalmi,Yes,New,1,1.0
+Kusal Mendis,Sri Lanka,Wicketkeeper-Batsman,Auction,Diamond,220.0,420.0,Peshawar Zalmi,Yes,New,1,1.9090909090909092
+Mohammad Wasim Jr.,Pakistan,Bowler,Auction,Diamond,220.0,410.0,Islamabad United,No,New,0,1.8636363636363635
+Kusal Perera,Sri Lanka,Wicketkeeper-Batsman,Auction,Diamond,220.0,310.0,Hyderabad Kingsmen,Yes,New,1,1.4090909090909092
+James Vince,England,Batsman,Auction,Diamond,220.0,300.0,Peshawar Zalmi,Yes,New,1,1.3636363636363635
+Aamir Jamal,Pakistan,All-rounder,Auction,Silver,110.0,190.0,Peshawar Zalmi,No,New,0,1.7272727272727273
+Ubaid Shah,Pakistan,Bowler,Auction,Emerging,60.0,270.0,Lahore Qalandars,No,New,0,4.5
+Khurram Shahzad,Pakistan,Bowler,Auction,Silver,110.0,270.0,Peshawar Zalmi,No,New,0,2.4545454545454546
+Mir Hamza,Pakistan,Bowler,Auction,Silver,110.0,240.0,Karachi Kings,No,New,0,2.1818181818181817
+Asif Afridi,Pakistan,Bowler,Auction,Emerging,60.0,240.0,Pindiz,No,New,0,4.0
+Mohammad Haris,Pakistan,Wicketkeeper-Batsman,Auction,Silver,110.0,220.0,Peshawar Zalmi,No,New,0,2.0
+Irfan Khan Niazi,Pakistan,All-rounder,Auction,Silver,110.0,290.0,Hyderabad Kingsmen,No,New,0,2.6363636363636362
+Josh Philippe,Australia,Wicketkeeper-Batsman,Auction,Silver,110.0,230.0,Sialkot Stallionz,Yes,New,1,2.090909090909091
+Max Bryant,Australia,Batsman,Auction,Emerging,60.0,195.0,Islamabad United,Yes,New,1,3.25
+Jahandad Khan,Pakistan,Bowler,Auction,Silver,110.0,250.0,Quetta Gladiators,No,New,0,2.272727272727273
+Johnson Charles,Saint Lucia,Batsman,Auction,Silver,110.0,200.0,Karachi Kings,Yes,New,1,1.8181818181818181
+Peter Siddle,Australia,Bowler,Auction,Diamond,220.0,250.0,Sialkot Stallionz,Yes,New,1,1.1363636363636365
+Tabraiz Shamsi,South Africa,Bowler,Auction,Diamond,220.0,220.0,Sialkot Stallionz,Yes,New,1,1.0
+Imad Wasim,Pakistan,All-rounder,Auction,Diamond,220.0,220.0,Islamabad United,No,New,0,1.0
+Richard Gleeson,England,Bowler,Auction,Silver,110.0,110.0,Islamabad United,Yes,New,1,1.0
+Shamar Joseph,Guyana,Bowler,Auction,Silver,110.0,110.0,Islamabad United,Yes,New,1,1.0
+Rishad Hossain,Bangladesh,Bowler,Auction,Silver,110.0,110.0,Pindiz,Yes,New,1,1.0
+Hassan Khan,United States,All-rounder,Auction,Silver,110.0,185.0,Hyderabad Kingsmen,Yes,New,1,1.6818181818181819
+Ottniel Baartman,South Africa,Bowler,Auction,Silver,110.0,110.0,Hyderabad Kingsmen,Yes,New,1,1.0
+Faisal Akram,Pakistan,All-rounder,Auction,Silver,110.0,125.0,Quetta Gladiators,No,New,0,1.1363636363636365
+Ben McDermott,Australia,Batsman,Auction,Silver,110.0,110.0,Quetta Gladiators,Yes,New,1,1.0
+Muhammad Waseem,United Arab Emirates,Batsman,Auction,Silver,110.0,110.0,Karachi Kings,Yes,New,1,1.0
+Laurie Evans,England,Batsman,Auction,Silver,110.0,110.0,Pindiz,Yes,New,1,1.0
+Sameer Minhas,Pakistan,Batsman,Auction,Emerging,60.0,190.0,Islamabad United,No,New,0,3.1666666666666665
+Mehran Mumtaz,Pakistan,Wicketkeeper-Batsman,Auction,Emerging,60.0,120.0,Islamabad United,No,New,0,2.0
+Saud Shakeel,Pakistan,Batsman,Auction,Emerging,60.0,65.0,Quetta Gladiators,No,New,0,1.0833333333333333
+Shan Masood,Pakistan,Batsman,Auction,Emerging,60.0,65.0,Sialkot Stallionz,No,New,0,1.0833333333333333
+Iftikhar Ahmed,Pakistan,All-rounder,Auction,Emerging,60.0,180.0,Peshawar Zalmi,No,New,0,3.0
+Haider Ali,Pakistan,Batsman,Auction,Emerging,60.0,150.0,Islamabad United,No,New,0,2.5
+Haseebullah Khan,Pakistan,Wicketkeeper-Batsman,Auction,Emerging,60.0,110.0,Lahore Qalandars,No,New,0,1.8333333333333333
+Irfan Khan Niazi,Pakistan,All-rounder,Auction,Silver,110.0,290.0,Hyderabad Kingsmen,No,New,0,2.6363636363636362
+Momin Qamar,Pakistan,Bowler,Auction,Emerging,60.0,107.5,Sialkot Stallionz,No,New,0,1.7916666666666667
+Khalid Usman,Pakistan,Bowler,Auction,Emerging,60.0,60.0,Peshawar Zalmi,No,New,0,1.0
+Aqib Ilyas,Oman,All-rounder,Auction,Emerging,60.0,60.0,Karachi Kings,Yes,New,1,1.0
+Khuzaima Bin Tanveer,United Arab Emirates,Batsman,Auction,Emerging,60.0,90.0,Karachi Kings,Yes,New,1,1.5
+Shahid Aziz,Pakistan,Bowler,Auction,Emerging,60.0,92.5,Karachi Kings,No,New,0,1.5416666666666667
+Shayan Jahangir,United States,Batsman,Auction,Emerging,60.0,60.0,Hyderabad Kingsmen,Yes,New,1,1.0
+Hammad Azam,United States,All-rounder,Auction,Emerging,60.0,60.0,Hyderabad Kingsmen,No,New,0,1.0
+Sharjeel Khan,Pakistan,Batsman,Auction,Emerging,60.0,60.0,Hyderabad Kingsmen,No,New,0,1.0
+Abdullah Fazal,Pakistan,Bowler,Auction,Emerging,60.0,67.5,Pindiz,No,New,0,1.125
+Amad Butt,Pakistan,Bowler,Auction,Emerging,60.0,80.0,Pindiz,No,New,0,1.3333333333333333
+Dian Forrester,South Africa,Batsman,Auction,Emerging,60.0,60.0,Pindiz,Yes,New,1,1.0
+Fawad Ali,Pakistan,Bowler,Auction,Emerging,60.0,60.0,Pindiz,No,New,0,1.0
+Kamran Ghulam,Pakistan,Batsman,Auction,Emerging,60.0,65.0,Pindiz,No,New,0,1.0833333333333333
+Mohammad Amir Khan,Pakistan,Bowler,Auction,Emerging,60.0,60.0,Pindiz,No,New,0,1.0
+Shahzaib Khan,Pakistan,Batsman,Auction,Emerging,60.0,60.0,Pindiz,No,New,0,1.0
+Nahid Rana,Bangladesh,Bowler,Auction,Emerging,60.0,60.0,Peshawar Zalmi,Yes,New,1,1.0
+Dasun Shanaka,Sri Lanka,All-rounder,Auction,Emerging,60.0,75.0,Lahore Qalandars,Yes,New,1,1.25
+Parvez Hossain,Bangladesh,Batsman,Auction,Emerging,60.0,60.0,Lahore Qalandars,Yes,New,1,1.0
+Asif Ali,Pakistan,Batsman,Auction,Emerging,60.0,60.0,Lahore Qalandars,No,New,0,1.0
+Hussain Talat,Pakistan,All-rounder,Auction,Emerging,60.0,77.5,Lahore Qalandars,No,New,0,1.2916666666666667
+Mohammad Hasnain,Pakistan,Bowler,Auction,Emerging,60.0,77.5,Lahore Qalandars,No,New,0,1.2916666666666667
+Tayyab Tahir,Pakistan,Batsman,Auction,Emerging,60.0,60.0,Lahore Qalandars,No,New,0,1.0
+Gudakesh Motie,Guyana,Bowler,Auction,Emerging,60.0,110.0,Lahore Qalandars,Yes,New,1,1.8333333333333333
+Wasim Akram Jr.,Pakistan,Bowler,Auction,Emerging,60.0,62.0,Quetta Gladiators,No,New,0,1.0333333333333334
+Khan Zaib,Pakistan,Batsman,Auction,Emerging,60.0,60.0,Quetta Gladiators,No,New,0,1.0
+Bismillah Khan,Pakistan,Wicketkeeper-Batsman,Auction,Emerging,60.0,60.0,Quetta Gladiators,No,New,0,1.0
+Saqib Khan,Pakistan,Bowler,Auction,Emerging,60.0,60.0,Quetta Gladiators,No,New,0,1.0
+Brett Hampton,New Zealand,All-rounder,Auction,Emerging,60.0,60.0,Quetta Gladiators,Yes,New,1,1.0
+Samuel Harper,England,Wicketkeeper-Batsman,Auction,Emerging,60.0,60.0,Quetta Gladiators,Yes,New,1,1.0
+Bevon Jacobs,New Zealand,All-rounder,Auction,Emerging,60.0,60.0,Quetta Gladiators,Yes,New,1,1.0
+Lachlan Shaw,Australia,Bowler,Auction,Emerging,60.0,60.0,Sialkot Stallionz,Yes,New,1,1.0
+Delano Potgieter,South Africa,Batsman,Auction,Emerging,60.0,60.0,Sialkot Stallionz,Yes,New,1,1.0
+Jahanzaib Sultan,Pakistan,Batsman,Auction,Emerging,60.0,60.0,Sialkot Stallionz,No,New,0,1.0
+Muhammad Awais Zafar,Pakistan,Bowler,Auction,Emerging,60.0,60.0,Sialkot Stallionz,No,New,0,1.0
+Abdul Subhan,Pakistan,Bowler,Auction,Emerging,60.0,62.5,Peshawar Zalmi,No,New,0,1.0416666666666667
+Mir Hamza Sajjad,Pakistan,Bowler,Auction,Emerging,60.0,70.0,Islamabad United,No,New,0,1.1666666666666667
+Mohammad Hamza Sohail,Pakistan,Bowler,Auction,Emerging,60.0,62.5,Karachi Kings,No,New,0,1.0416666666666667
+Dipendra Singh Airee,Nepal,All-rounder,Auction,Emerging,60.0,60.0,Islamabad United,Yes,New,1,1.0
+Sameen Gul,Pakistan,Bowler,Auction,Emerging,60.0,60.0,Islamabad United,No,New,0,1.0
+Ihsanullah,Pakistan,Bowler,Auction,Emerging,60.0,105.0,Karachi Kings,No,New,0,1.75
+Hunain Shah,Pakistan,Bowler,Auction,Emerging,60.0,60.0,Hyderabad Kingsmen,No,New,0,1.0
+Asif Mehmood,Pakistan,Bowler,Auction,Emerging,60.0,60.0,Hyderabad Kingsmen,No,New,0,1.0
+Rizwan Mehmood,Pakistan,All-rounder,Auction,Emerging,60.0,60.0,Hyderabad Kingsmen,No,New,0,1.0
+Fawad Alam,Pakistan,Batsman,Auction,Emerging,60.0,60.0,Pindiz,No,New,0,1.0
+Ibrar Ahmed,Pakistan,Bowler,Auction,Emerging,60.0,60.0,Pindiz,No,New,0,1.0
